@@ -16,6 +16,15 @@ h1, h2, nav a {
     font-weight: 700;
 }
 
+a {
+    color: #FFE4C4;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #A0522D;
+}
+
 header {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -43,4 +52,76 @@ h1 {
     text-transform: uppercase;
     font-size: 2rem;
     letter-spacing: 3px;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-top: 1px solid #FFE4C4;
+    border-bottom: 1px solid #FFE4C4;
+    text-align: center;
+}
+
+nav a {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 10px;
+    border: 2px dashed transparent;
+}
+
+nav a:hover {
+    color: #FFE4C4;
+    border: 2px dashed #A0522D;
+}
+
+main {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+main p {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.eras {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.eras a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    border: 2px solid #FFE4C4;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    text-align: center;
+    padding: 20px;
+}
+
+.eras a:hover {
+    border: 2px dashed #A0522D;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #FFE4C4;
+    font-size: 0.9rem;
 }
