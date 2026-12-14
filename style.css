@@ -118,8 +118,6 @@ main p {
 }
 
 footer {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
     padding: 20px;
     margin-top: 40px;
     border-top: 1px solid #FFE4C4;
